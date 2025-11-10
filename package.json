@@ -33,7 +33,7 @@
     "time-picker-hook",
     "react-time-picker-hook"
   ],
-  "author": "<pavel.feschenko@gmail.com>",
+  "author": "Pavel Feschenko <pavel.feschenko@gmail.com>",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/rehookify/datepicker/issues"
